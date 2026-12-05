@@ -1673,7 +1673,10 @@
      "away": "Kökjal",
      "venue": "Arslanbob",
      "time": "15:00",
-     "score": null,
+     "score": [
+      5,
+      6
+     ],
      "odds": [
       1.85,
       5.3,
@@ -1747,7 +1750,10 @@
      "away": "Aksay Plateau Select",
      "venue": "Kara-Koyun Valley",
      "time": "13:00",
-     "score": null,
+     "score": [
+      4,
+      2
+     ],
      "odds": [
       1.1,
       9.5,
@@ -1773,7 +1779,10 @@
      "away": "Kökjal",
      "venue": "Chatkal valley",
      "time": "15:00",
-     "score": null,
+     "score": [
+      3,
+      3
+     ],
      "odds": [
       2.3,
       5.3,
@@ -1786,7 +1795,10 @@
      "away": "Boztorgoy",
      "venue": "Naiman grounds",
      "time": "13:00",
-     "score": null,
+     "score": [
+      4,
+      4
+     ],
      "odds": [
       3.05,
       5.7,
@@ -1799,7 +1811,10 @@
      "away": "Chubar (Highland)",
      "venue": "Upper Besh-Tash",
      "time": "14:00",
-     "score": null,
+     "score": [
+      11,
+      7
+     ],
      "odds": [
       1.35,
       6.65,
@@ -1812,7 +1827,10 @@
      "away": "Chatkal Highlands Select",
      "venue": "Northern Steppe",
      "time": "15:00",
-     "score": null,
+     "score": [
+      4,
+      4
+     ],
      "odds": [
       1.6,
       5.85,
