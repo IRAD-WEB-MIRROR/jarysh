@@ -137,7 +137,7 @@
       "seed_home": "isez:1",
       "seed_away": "hl:2",
       "home": "Chu",
-      "away": null,
+      "away": "Karakoyun",
       "time": "19:00",
       "score": null
      },
@@ -145,7 +145,7 @@
       "id": "sf2",
       "seed_home": "hl:1",
       "seed_away": "isez:2",
-      "home": null,
+      "home": "Boztorgoy",
       "away": "Talas",
       "time": "21:00",
       "score": null
@@ -1766,7 +1766,10 @@
      "away": "Moiynkum Select",
      "venue": "Karatau",
      "time": "14:00",
-     "score": null,
+     "score": [
+      9,
+      2
+     ],
      "odds": [
       1.1,
       9.5,
