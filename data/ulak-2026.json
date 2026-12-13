@@ -139,7 +139,11 @@
       "home": "Chu",
       "away": "Karakoyun",
       "time": "19:00",
-      "score": null
+      "score": [
+       6,
+       5
+      ],
+      "golden_goal": true
      },
      {
       "id": "sf2",
@@ -148,7 +152,10 @@
       "home": "Boztorgoy",
       "away": "Talas",
       "time": "21:00",
-      "score": null
+      "score": [
+       5,
+       4
+      ]
      }
     ]
    },
@@ -161,8 +168,8 @@
       "id": "final",
       "seed_home": "win:sf1",
       "seed_away": "win:sf2",
-      "home": null,
-      "away": null,
+      "home": "Chu",
+      "away": "Boztorgoy",
       "time": "19:00",
       "score": null
      }
